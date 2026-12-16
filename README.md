@@ -3,7 +3,6 @@
 국내 주식의 시세, 공시 실적, 투자의견을 한 화면에서 보고, 조회한 자료를 근거로 AI에게 질문하는 웹 서비스입니다.
 
 > **팀 원본 [JongSeoIm/k-fincheck](https://github.com/JongSeoIm/k-fincheck)의 포크입니다.** 4인 팀이 함께 만든 통합본과 커밋 기록을 그대로 담았습니다. 팀 전체 코드를 제가 작성한 것은 아닙니다.
-> 제가 개인 브랜치에서 구현한 버전은 [andykim1013/K-FinCheck](https://github.com/andykim1013/K-FinCheck)에 따로 정리했습니다.
 > 학습용 프로젝트이며 투자 권유가 아닙니다.
 
 ![메인 화면 설계서](docs/screens/K-FinCheck_화면설계서_메인.png)
